@@ -1,9 +1,9 @@
 # Mengurutkan Game berdasarkan Platform: Shell Sort vs Quick Sort
 
 ## Anggota
-- [NIM] [Nama lengkap]
-- [NIM] [Nama lengkap]
-
+- 103022500088 Dharmawan Jati
+- 103022300012 Muhammad Bintang
+- 103022300020 Nadya Sekar Rahmawati
 ## Studi kasus
 User story: "Sebagai analis bisnis publisher game, saya ingin mengurutkan daftar game berdasarkan nama platform, sehingga saya bisa mengelompokkan data penjualan per platform."
 Data: vgsales.csv (16.598 game, 31 platform).
