@@ -1,0 +1,19 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urutkan game per platform</title>
+<style>
+body{font:15px/1.5 "Trebuchet MS",sans-serif;max-width:960px;margin:auto;padding:16px;background:#eef1f6;color:#17213a}
+h1{border-bottom:6px solid #3346c4}button,select,input{font:inherit;padding:6px;margin:4px 8px 4px 0}
+.w{overflow:auto;max-height:420px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #c5ccdc;padding:4px 8px;text-align:left}
+canvas{background:#fff;margin:12px 0}
+</style>
+<h1>Urutkan game berdasarkan platform</h1>
+<p><label>Pilih vgsales.csv <input type="file" id="file" accept=".csv"></label></p>
+<label>Algoritma <select id="algo"><option value="shell">Shell Sort</option><option value="quick">Quick Sort</option><option value="quick3">Quick Sort 3-way</option></select></label>
+<label>Jumlah data <input type="number" id="n" value="1000" min="10" max="100000"></label>
+<button id="run" disabled>Urutkan</button><button id="bench" disabled>Jalankan pengujian</button>
+<p id="status" role="status">Muat dataset untuk mulai.</p>
+<div class="w"><table id="games"></table></div>
+<div id="charts"></div>
+<div class="w"><table id="results"></table></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="sort.js"></script><script src="app.js"></script></html>
