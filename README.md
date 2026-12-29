@@ -47,13 +47,10 @@ Relevansi: pasangan rekursif wajib pada soal dan cepat bila kunci beragam. Kolom
 
 ## Grafik Perbandingan
 
-<img width="1233" height="622" alt="image" src="https://github.com/user-attachments/assets/49691130-f35c-4b63-bd8d-b873e9b84a1e" />
+<img width="1038" height="136" alt="image" src="https://github.com/user-attachments/assets/96a1b140-0d43-44b5-8dac-fd79df716621" />
 
-*Gambar 1. Waktu eksekusi terhadap ukuran data*
+<img width="937" height="136" alt="image" src="https://github.com/user-attachments/assets/9a2163d6-d351-46fa-8bc3-d56772bae1e7" />
 
-![Gambar 2. Jumlah perbandingan terhadap ukuran data](screenshots/grafik-perbandingan.png)
-
-*Gambar 2. Jumlah perbandingan terhadap ukuran data*
 
 ## Analisis Kompleksitas
 
