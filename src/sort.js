@@ -23,22 +23,7 @@ const quickSort = { name: "Quick Sort (pivot terakhir)", sort(a) {
   })(0, a.length - 1);
   return c;
 }};
-const quick3 = { name: "Quick Sort 3-way", sort(a) {
-  let c = 0;
-  (function qs(lo, hi) {
-    if (lo >= hi) return;
-    const p = key(a[(lo + hi) >> 1]); let lt = lo, i = lo, gt = hi;
-    while (i <= gt) {
-      const k = key(a[i]); c++;
-      if (k < p) swap(a, lt++, i++);
-      else if (c++, k > p) swap(a, i, gt--);
-      else i++;
-    }
-    qs(lo, lt - 1); qs(gt + 1, hi);
-  })(0, a.length - 1);
-  return c;
-}};
-const STRATEGIES = { shell: shellSort, quick: quickSort, quick3 };
+const STRATEGIES = { shell: shellSort, quick: quickSort };
 const SIZES = [100, 200, 400, 600, 800, 1000, 5000, 10000, 50000, 100000];
 const SCENARIOS = ["acak", "terurut", "terbalik"];
 
